@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФрешМаркет — Свежесть в каждом продукте</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="flex justify-between items-center px-4 md:px-12 py-4 md:py-6 sticky top-0 bg-white/80 backdrop-blur-md z-50">
+        <div class="flex items-center gap-2">
+            <span class="text-xl md:text-2xl">🧺</span>
+            <div>
+                <h1 class="font-extrabold text-lg md:text-xl text-[#4A5D45] leading-none">ФрешМаркет</h1>
+                <p class="text-[8px] md:text-[10px] text-gray-400 font-bold uppercase tracking-tighter">Свежие фрукты и овощи</p>
+            </div>
+        </div>
+        
+        <div class="hidden sm:flex gap-4 md:gap-10 text-[#4A5D45] font-semibold text-sm md:text-base">
+            <a href="#products" class="hover:text-green-600 transition">Товары</a>
+            <a href="#schedule" class="hover:text-green-600 transition">График</a>
+            <a href="#contacts" class="hover:text-green-600 transition">Адрес</a>
+        </div>
+        
+        <a href="#contacts" class="btn-green text-white px-5 md:px-8 py-2 md:py-3 rounded-full font-bold text-sm md:text-base shadow-lg shadow-green-200 hover:scale-105 transition">
+            Связаться
+        </a>
+    </nav>
+
+    <section class="hero-bg min-h-[80vh] md:min-h-[90vh] flex flex-col items-center justify-center text-center px-6 relative overflow-hidden">
+        <div class="bg-fruit text-5xl md:text-8xl top-10 left-5 md:top-20 md:left-20 -rotate-12">🍎</div>
+        <div class="bg-fruit text-4xl md:text-7xl bottom-10 right-10 md:bottom-20 md:right-40 rotate-12">🥕</div>
+        <div class="bg-fruit text-3xl md:text-6xl top-20 right-5 md:top-40 md:right-20 -rotate-45">🥬</div>
+
+        <div class="z-10 w-full max-w-4xl">
+            <div class="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full shadow-sm border border-orange-100 mb-6 md:mb-10">
+                <span class="text-orange-400">⚡</span>
+                <span class="text-[10px] md:text-sm font-bold text-gray-500 uppercase tracking-wide">Доставка в день заказа</span>
+            </div>
+            
+            <h2 class="text-4xl md:text-7xl lg:text-8xl font-extrabold text-[#2D3E28] mb-6 tracking-tight leading-tight">
+                Самые свежие <span class="text-[#5FA33E]">фрукты</span> и <br class="hidden md:block"> <span class="text-[#F5A623]">овощи</span>
+            </h2>
+            
+            <p class="text-gray-500 max-w-lg mx-auto mb-8 md:mb-12 text-base md:text-lg font-medium leading-relaxed">
+                Прямо с фермы на ваш стол. Качество, свежесть и натуральность в каждом продукте.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4 md:gap-6">
+                <a href="#products" class="btn-green text-white px-8 py-4 md:py-5 rounded-full font-extrabold text-base md:text-lg flex items-center justify-center gap-3 shadow-xl shadow-green-100 hover:bg-green-700 transition">
+                    🧺 Смотреть товары
+                </a>
+                <a href="#contacts" class="bg-white border-2 border-[#E8F0E5] text-[#5FA33E] px-8 py-4 md:py-5 rounded-full font-extrabold text-base md:text-lg flex items-center justify-center gap-3 hover:bg-green-50 transition">
+                    📍 Где мы?
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-16 md:py-24 px-6 md:px-12 max-w-[1400px] mx-auto">
+        <div class="text-center mb-12 md:mb-20">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-[#2D3E28] mb-4">Наши продукты</h2>
+            <p class="text-gray-400 text-base md:text-lg">Свежесть по доступным ценам</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <div class="bg-white p-6 md:p-8 rounded-[30px] md:rounded-[40px] card-shadow border-2 border-transparent hover:border-green-500 transition-all duration-300 group">
+                <div class="bg-pink-50 aspect-square rounded-2xl md:rounded-3xl flex items-center justify-center text-5xl md:text-7xl mb-6 md:mb-8 group-hover:scale-110 transition">🍅</div>
+                <h3 class="font-extrabold text-xl md:text-2xl text-gray-800 mb-1">Свежие помидоры</h3>
+                <p class="text-[#5FA33E] font-black text-lg md:text-xl mb-6">120₽/кг</p>
+                <button class="w-full py-3 md:py-4 rounded-xl md:rounded-2xl bg-[#F4F9F1] text-[#5FA33E] font-bold group-hover:bg-green-500 group-hover:text-white transition">Добавить</button>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-[30px] md:rounded-[40px] card-shadow border-2 border-transparent hover:border-green-500 transition-all duration-300 group">
+                <div class="bg-green-50 aspect-square rounded-2xl md:rounded-3xl flex items-center justify-center text-5xl md:text-7xl mb-6 md:mb-8 group-hover:scale-110 transition">🥒</div>
+                <h3 class="font-extrabold text-xl md:text-2xl text-gray-800 mb-1">Огурцы</h3>
+                <p class="text-[#5FA33E] font-black text-lg md:text-xl mb-6">90₽/кг</p>
+                <button class="w-full py-3 md:py-4 rounded-xl md:rounded-2xl bg-[#F4F9F1] text-[#5FA33E] font-bold group-hover:bg-green-500 group-hover:text-white transition">Добавить</button>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-[30px] md:rounded-[40px] card-shadow border-2 border-transparent hover:border-green-500 transition-all duration-300 group">
+                <div class="bg-orange-50 aspect-square rounded-2xl md:rounded-3xl flex items-center justify-center text-5xl md:text-7xl mb-6 md:mb-8 group-hover:scale-110 transition">🍊</div>
+                <h3 class="font-extrabold text-xl md:text-2xl text-gray-800 mb-1">Апельсины</h3>
+                <p class="text-[#5FA33E] font-black text-lg md:text-xl mb-6">150₽/кг</p>
+                <button class="w-full py-3 md:py-4 rounded-xl md:rounded-2xl bg-[#F4F9F1] text-[#5FA33E] font-bold group-hover:bg-green-500 group-hover:text-white transition">Добавить</button>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-[30px] md:rounded-[40px] card-shadow border-2 border-transparent hover:border-green-500 transition-all duration-300 group">
+                <div class="bg-yellow-50 aspect-square rounded-2xl md:rounded-3xl flex items-center justify-center text-5xl md:text-7xl mb-6 md:mb-8 group-hover:scale-110 transition">🍌</div>
+                <h3 class="font-extrabold text-xl md:text-2xl text-gray-800 mb-1">Бананы</h3>
+                <p class="text-[#5FA33E] font-black text-lg md:text-xl mb-6">80₽/кг</p>
+                <button class="w-full py-3 md:py-4 rounded-xl md:rounded-2xl bg-[#F4F9F1] text-[#5FA33E] font-bold group-hover:bg-green-500 group-hover:text-white transition">Добавить</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="py-16 md:py-24 bg-[#F9F8F3]">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-[#2D3E28] mb-10 md:mb-16">Мы всегда рады вам</h2>
+            
+            <div class="bg-white rounded-[30px] md:rounded-[50px] p-6 md:p-12 card-shadow">
+                <div class="flex flex-col md:flex-row justify-between items-center py-4 md:py-6 border-b border-gray-50 gap-2">
+                    <span class="text-lg md:text-xl font-bold text-gray-600">Пн - Пт</span>
+                    <span class="text-xl md:text-2xl font-black text-[#5FA33E]">8:00 - 20:00</span>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-center py-4 md:py-6 border-b border-gray-50 gap-2">
+                    <span class="text-lg md:text-xl font-bold text-gray-600">Суббота</span>
+                    <span class="text-xl md:text-2xl font-black text-[#5FA33E]">9:00 - 19:00</span>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-center py-4 md:py-6 gap-2">
+                    <span class="text-lg md:text-xl font-bold text-gray-600">Воскресенье</span>
+                    <span class="text-xl md:text-2xl font-black text-[#5FA33E]">10:00 - 18:00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="py-16 md:py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10 items-stretch">
+            <div class="contact-card p-8 md:p-16 rounded-[40px] md:rounded-[60px] text-white flex flex-col justify-center">
+                <h3 class="text-2xl md:text-4xl font-extrabold mb-8 md:mb-10">Контакты</h3>
+                <div class="space-y-6 md:space-y-8 text-base md:text-xl">
+                    <div class="flex items-center gap-4 md:gap-6">
+                        <span class="bg-white/20 p-3 md:p-4 rounded-xl md:rounded-2xl">📍</span>
+                        <p class="font-semibold">г. Москва, ул. Садовая, 15</p>
+                    </div>
+                    <div class="flex items-center gap-4 md:gap-6">
+                        <span class="bg-white/20 p-3 md:p-4 rounded-xl md:rounded-2xl">📞</span>
+                        <p class="font-semibold">+7 (495) 123-45-67</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-100 rounded-[40px] md:rounded-[60px] overflow-hidden min-h-[300px] md:min-h-[400px] relative border-4 md:border-8 border-white shadow-2xl">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.183748239272!2d37.617635!3d55.755826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzIwLjkiTiAzN8KwMzcnMDMuNSJF!5e0!3m2!1sru!2sru!4v1641234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#4A6D38] text-white py-12 md:py-20 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16">
+            <div class="text-center md:text-left">
+                <h4 class="font-black text-2xl md:text-3xl mb-4 md:mb-6">ФрешМаркет</h4>
+                <p class="text-green-100/70 text-sm md:text-lg">Свежесть прямо с грядки.</p>
+            </div>
+            </div>
+    </footer>
+
+</body>
+</html>

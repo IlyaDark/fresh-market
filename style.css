@@ -1,0 +1,41 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body { 
+    font-family: 'Manrope', sans-serif; 
+    background-color: #FDFCF8; 
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+}
+
+.hero-bg {
+    background: radial-gradient(circle at 50% 50%, #FFFFFF 0%, #F9F7F0 100%);
+}
+
+.bg-fruit {
+    position: absolute;
+    opacity: 0.1;
+    filter: blur(1px);
+    z-index: 0;
+    user-select: none;
+    pointer-events: none; /* Чтобы не мешали кликать по кнопкам */
+}
+
+.card-shadow {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03); /* Чуть мягче тень для мобилок */
+}
+
+.contact-card {
+    background: linear-gradient(135deg, #7BB55A 0%, #F7A823 100%);
+}
+
+.btn-green {
+    background-color: #5FA33E;
+    transition: all 0.3s ease;
+}
+
+/* Убираем синее выделение при нажатии на мобильных */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
